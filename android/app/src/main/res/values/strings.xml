@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Xcelerate</string>
+    <string name="title_activity_main">Xcelerate</string>
+    <string name="package_name">com.xcelerate.app</string>
+    <string name="custom_url_scheme">com.xcelerate.app</string>
+</resources>
